@@ -1,0 +1,4 @@
+interface:
+  display_name: "日式动画分镜"
+  short_description: "从剧本、草图或参考片整理日式二维动画分镜，设计视点、表演、音画与切点"
+  default_prompt: "使用 $anime-storyboard，把这场戏拆成可试剪的日式动画分镜。"
