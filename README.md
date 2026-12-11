@@ -60,6 +60,8 @@
 | **动画制作** | [七步流程与地铁口、门铃图解](skills/maimai-tangtang-animation/references/workflow.md) · [动画制作 skill](skills/maimai-tangtang-animation/SKILL.md) · [首帧画风 skill](skills/mmt-cel-first-frame/SKILL.md) |
 | **项目进展** | [项目地图](docs/project-map.md) |
 
+角色页的八张基础三视图采用 CC BY-NC-SA 4.0，具体授权文件及署名要求见[素材使用说明](USAGE.md)。
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/create-dark.svg">
   <img src="assets/readme/create-light.svg" width="100%" alt="一起玩 · Create">

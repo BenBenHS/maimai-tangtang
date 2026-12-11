@@ -35,4 +35,6 @@
 | 麦麦 | [常服](../assets/characters/maimai-casual.png) | [JK制服](../assets/characters/maimai-school.png) | [家居服](../assets/characters/maimai-home.png) | [女仆装](../assets/characters/maimai-maid.png) |
 | 糖糖 | [常服](../assets/characters/tangtang-casual.png) | [JK制服](../assets/characters/tangtang-school.png) | [家居服](../assets/characters/tangtang-home.png) | [女仆装](../assets/characters/tangtang-maid.png) |
 
-创作时可以查阅[服装人设图册](outfit-designs.md)。按日期保存的直播间素材见[直播间每日换装立绘](wardrobe.md)。拟公开的展示与再使用范围见[使用说明](../USAGE.md)。
+上表八张基础三视图采用 CC BY-NC-SA 4.0，具体授权范围与署名要求见[使用说明](../USAGE.md)。
+
+创作时可以查阅[服装人设图册](outfit-designs.md)。按日期保存的直播间素材见[直播间每日换装立绘](wardrobe.md)。
