@@ -2,7 +2,7 @@
 
 《麦麦起床》和《再扫一遍》的首帧、分镜与提示词整理在一起，也附上当前人设、声线、新家场景和最新 Blender 工程。
 
-**[完整素材包 ZIP](https://github.com/BenBenHS/maimai-tangtang/releases/download/practice-kit-20261120/maimai-tangtang-tutorial-practice-20261120.zip) · [发布页](https://github.com/BenBenHS/maimai-tangtang/releases/tag/practice-kit-20261120) · [夸克网盘](https://pan.quark.cn/s/8b0b805485dd) · [在线文件目录](../tutorials/practice-kit-20261120/)**
+**[完整素材包 ZIP](https://github.com/BenBenHS/maimai-tangtang/releases/download/practice-kit-20261120/maimai-tangtang-tutorial-practice-20261120.zip) · [发布页](https://github.com/BenBenHS/maimai-tangtang/releases/tag/practice-kit-20261120) · [夸克网盘](https://pan.quark.cn/s/2862ce62ff5e) · [在线文件目录](../tutorials/practice-kit-20261120/)**
 
 ## 当前人设参考
 
@@ -67,7 +67,9 @@ Blender 工程已独立打开检查，贴图已内嵌。室内漫游场景包括
 
 [七镜首帧](../tutorials/practice-kit-20261120/05_%E5%86%8D%E6%89%AB%E4%B8%80%E9%81%8D/%E4%B8%83%E9%95%9C%E9%A6%96%E5%B8%A7/) · [图片上传顺序](../tutorials/practice-kit-20261120/05_%E5%86%8D%E6%89%AB%E4%B8%80%E9%81%8D/02_%E5%9B%BE%E7%89%87%E9%A1%BA%E5%BA%8F%E4%B8%8E%E8%B7%9F%E7%BB%83%E8%AF%B4%E6%98%8E.md) · [30秒提示词原文](../tutorials/practice-kit-20261120/05_%E5%86%8D%E6%89%AB%E4%B8%80%E9%81%8D/00_%E5%AE%8C%E6%95%B4%E6%8F%90%E7%A4%BA%E8%AF%8D_%E7%94%A8%E6%88%B7%E5%8E%9F%E6%96%87.md) · [直接复制版 TXT](../tutorials/practice-kit-20261120/05_%E5%86%8D%E6%89%AB%E4%B8%80%E9%81%8D/01_%E5%AE%8C%E6%95%B4%E6%8F%90%E7%A4%BA%E8%AF%8D_%E7%9B%B4%E6%8E%A5%E5%A4%8D%E5%88%B6.txt)。
 
-S02采用原画风版，S07采用v3。完整保留本次指定的30秒时间点、日语对白、镜头和声音安排；历史分镜板有差异时，以这份提示词为准。本包未将该最新方案标为已生成并验收的视频。
+**2026-12-12 更新**　请用 [S02.png](../tutorials/practice-kit-20261120/05_再扫一遍/七镜首帧/S02.png) 作为第 2 张图（00:03–00:07）。已下载旧包的同学只需替换这一张，移出原来的 `S02_原画风版.png`，上传时共选七张图。第 7 张仍用 `S07_v3.png`。
+
+完整保留本次指定的30秒时间点、日语对白、镜头和声音安排；历史分镜板有差异时，以这份提示词为准。本包未将该最新方案标为已生成并验收的视频。
 
 ## 使用与更新
 
