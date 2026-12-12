@@ -16,7 +16,9 @@
 
 2026-11-20更新：[《麦麦起床》与《再扫一遍》跟练资料](docs/tutorial-practice.md)，包含两期七镜首帧、分镜和提示词，以及当前人设、指定声线、新家72机位和最新Blender工程。
 
-**[下载完整ZIP](https://github.com/BenBenHS/maimai-tangtang/releases/download/practice-kit-20261120/maimai-tangtang-tutorial-practice-20261120.zip) · [夸克网盘](https://pan.quark.cn/s/8b0b805485dd) · [在线查看与使用说明](docs/tutorial-practice.md)**
+2026-12-12 修正了《再扫一遍》第 2 张首帧。已下载旧包可单独下载 [S02.png](tutorials/practice-kit-20261120/05_再扫一遍/七镜首帧/S02.png) 替换旧图。夸克合集内请打开「07_教程跟练_麦麦起床与再扫一遍」。
+
+**[下载完整ZIP](https://github.com/BenBenHS/maimai-tangtang/releases/download/practice-kit-20261120/maimai-tangtang-tutorial-practice-20261120.zip) · [夸克网盘](https://pan.quark.cn/s/2862ce62ff5e) · [在线查看与使用说明](docs/tutorial-practice.md)**
 
 
 ## 拿自己的剧本试一镜
