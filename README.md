@@ -60,6 +60,7 @@
 | **角色与服装** | [角色介绍和基础三视图](docs/characters.md) · [190 张服装人设图](docs/outfit-designs.md) · [直播换装立绘](docs/wardrobe.md) |
 | **声音与翻唱** | [豆包情绪语音试听 · RVC 翻唱模型下载](docs/voice.md) |
 | **动画制作** | [七步流程与地铁口、门铃图解](skills/maimai-tangtang-animation/references/workflow.md) · [动画制作 skill](skills/maimai-tangtang-animation/SKILL.md) · [首帧画风 skill](skills/mmt-cel-first-frame/SKILL.md) |
+| **战斗分镜** | [《观星台》战斗分镜 Skill](skills/anime-battle-storyboard) · [第一期免安装版](tutorials/observatory-01/battle-storyboard.md) · [下载第一期 Codex 安装包](https://github.com/BenBenHS/maimai-tangtang/raw/main/tutorials/observatory-01/anime-battle-storyboard.zip) |
 | **项目进展** | [项目地图](docs/project-map.md) |
 
 角色页的八张基础三视图采用 CC BY-NC-SA 4.0，具体授权文件及署名要求见[素材使用说明](USAGE.md)。
